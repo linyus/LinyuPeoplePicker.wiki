@@ -1,4 +1,4 @@
-# **Welcome to the LinyuPeoplePicker wiki!**
+## # **Welcome to the LinyuPeoplePicker wiki!**
 
 People Picker Code Control for Canvas, you can try it in your app.
 
